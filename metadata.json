@@ -1,0 +1,8 @@
+{
+  "name": "Remix Atlas Forge Square",
+  "description": "A fintech platform featuring live global market charts and professional portfolio management in a premium navy and white design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
